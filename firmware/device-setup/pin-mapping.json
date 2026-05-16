@@ -1,0 +1,98 @@
+[
+  {
+    "pin": "37",
+    "pinType": "digitalInput",
+    "address": "%IX0.0",
+    "name": "INPUT1"
+  },
+  {
+    "pin": "38",
+    "pinType": "digitalInput",
+    "address": "%IX0.1",
+    "name": "INPUT2"
+  },
+  {
+    "pin": "34",
+    "pinType": "digitalInput",
+    "address": "%IX0.2",
+    "name": "INPUT3"
+  },
+  {
+    "pin": "35",
+    "pinType": "digitalInput",
+    "address": "%IX0.3",
+    "name": "INPUT4"
+  },
+  {
+    "pin": "04",
+    "pinType": "digitalInput",
+    "address": "%IX0.4",
+    "name": "EC11_Button"
+  },
+  {
+    "pin": "13",
+    "pinType": "digitalInput",
+    "address": "%IX0.5",
+    "name": "EC11_A"
+  },
+  {
+    "pin": "14",
+    "pinType": "digitalInput",
+    "address": "%IX0.6",
+    "name": "EC11_B"
+  },
+  {
+    "pin": "0",
+    "pinType": "digitalInput",
+    "address": "%IX0.7",
+    "name": "BOOT"
+  },
+  {
+    "pin": "02",
+    "pinType": "digitalOutput",
+    "address": "%QX0.0",
+    "name": "OUTPUT1"
+  },
+  {
+    "pin": "27",
+    "pinType": "digitalOutput",
+    "address": "%QX0.1",
+    "name": "OUTPUT2"
+  },
+  {
+    "pin": "33",
+    "pinType": "digitalOutput",
+    "address": "%QX0.2",
+    "name": "OUTPUT3"
+  },
+  {
+    "pin": "32",
+    "pinType": "digitalOutput",
+    "address": "%QX0.3",
+    "name": "OUTPUT4"
+  },
+  {
+    "pin": "36",
+    "pinType": "analogInput",
+    "address": "%IW0",
+    "name": "ANALOGINPUT1"
+  },
+  {
+    "pin": "39",
+    "pinType": "analogInput",
+    "address": "%IW1",
+    "name": "ANALOGINPUT2"
+  },
+  {
+    "pin": "25",
+    "pinType": "analogOutput",
+    "address": "%QW0",
+    "name": "ANALOGOUTPUT1"
+  },
+  {
+    "pin": "26",
+    "pinType": "analogOutput",
+    "address": "%QW1",
+    "name": "ANALOGOUTPUT2"
+  }
+]

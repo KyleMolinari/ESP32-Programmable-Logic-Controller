@@ -1,0 +1,31 @@
+{
+  "deviceBoard": "ESP32 Generic",
+  "communicationPort": "COM3",
+  "runtimeIpAddress": "",
+  "compileOnly": false,
+  "communicationConfiguration": {
+    "modbusRTU": {
+      "rtuInterface": "Serial",
+      "rtuBaudRate": "115200",
+      "rtuSlaveId": 1,
+      "rtuRS485ENPin": null
+    },
+    "modbusTCP": {
+      "tcpInterface": "Wi-Fi",
+      "tcpMacAddress": "DE:AD:BE:EF:DE:AD",
+      "tcpWifiSSID": "SSID",
+      "tcpWifiPassword": "PASSWORD",
+      "tcpStaticHostConfiguration": {
+        "ipAddress": "",
+        "dns": "",
+        "gateway": "",
+        "subnet": ""
+      }
+    },
+    "communicationPreferences": {
+      "enabledRTU": false,
+      "enabledTCP": true,
+      "enabledDHCP": true
+    }
+  }
+}
