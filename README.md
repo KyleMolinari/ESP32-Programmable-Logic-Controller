@@ -86,4 +86,37 @@ The PLC communicates with Ignition SCADA using Modbus TCP over Wi-Fi for real-ti
 - Ignition SCADA
 - EasyEDA
 
+---
 
+## Repository Structure
+
+### `/firmware`
+
+- **`/device-setup`**
+  - JSON configuration files for OpenPLC
+  - Pin mapping for ESP32 I/O assignment in OpenPLC
+
+- **`/function-blocks`**
+  - Custom C++ function blocks for use in OpenPLC ladder diagram
+  - Implements extended functionality such as HMI control and sensor data collection
+
+- **`/programs`**
+  - OpenPLC ladder logic program files (`.ld`)
+  - main.ld is the program file used in the demo video 
+
+---
+
+### `/hardware`
+
+- Electrical schematics
+
+- Bill of Materials
+  
+- **`/pcb`**
+  -  Gerber files for PCB fabrication
+  
+---
+
+### `/images`
+
+- Visual aids/documentation
