@@ -1,12 +1,16 @@
 # ESP32 Programmable Logic Controller
 
-A custom designed programmable logic controller (PLC) built around the ESP32, featuring 3-24V compatable I/O, HMI display and controls, and Modbus TCP communication for integration with Ignition SCADA software 
+A custom designed programmable logic controller (PLC) built around the ESP32, featuring 3-24V compatible I/O, HMI display and controls, and Modbus TCP communication for integration with Ignition SCADA software 
+
+This project demonstrates end-to-end embedded and industrial control system development, including PCB design, embedded programming, industrial networking, HMI development, and SCADA integration
 
 It supports programming in Ladder Diagram (LD), Structured Text (ST), Function Block Diagram (FBD), Sequential Function Chart (SFC), and Instruction List (IL) through OpenPLC
 
-This project was developed to demonstrate end-to-end embedded and industrial control system development, including PCB design, assembly, and testing, analog signal conditioning, embedded programming, industrial networking, HMI development, and SCADA integration
+### Demo Video
+[![ESP32 PLC Demo Video](images/demo_video_thumbnail.png)](https://youtu.be/9aVZepxMlHI)
 
-![ESP32 PLC - Labelled](images/labelled.jpg)
+### ESP32 PLC - Labelled Hardware
+![ESP32 PLC - Labelled](images/device_labelled.jpg)
 
 ---
 
@@ -19,17 +23,17 @@ This project was developed to demonstrate end-to-end embedded and industrial con
   - Compatible with industrial sensors and switches
   - Reverse polarity protection
 
-- **2 Configurable Analog Inputs**
+- **2 Analog Inputs**
   - Supports:
     - 0–3.3V
     - 0–5V
     - 0–10V
-    - 4–20mA
+    - 4–20mA current loop
 
 - **4 Digital Outputs**
   
 - **2 Analog Outputs**
-  - 0-3.3V analog output
+  - 0-3.3V analog output (can use external module to convert to 4-20mA)
  
 - **I<sup>2</sup>C and SPI Headers**
   - Allows for easy sensor integration
@@ -52,7 +56,7 @@ The system includes a 240x320 TFT display with rotary encoder menu navigation
 
 ## SCADA Integration
 
-The PLC interfaces with Ignition SCADA using Modbus TCP over Wi-Fi
+The PLC communicates with Ignition SCADA using Modbus TCP over Wi-Fi for real-time industrial monitoring and control
 
 ### Supported Functionality
 
@@ -81,18 +85,5 @@ The PLC interfaces with Ignition SCADA using Modbus TCP over Wi-Fi
 - OpenPLC
 - Ignition SCADA
 - EasyEDA
-
----
-
-## Images
-
-### PCB
-![Unassembled PCB](images/1000011788.jpg)
-
-### Assembled Board
-![Assembled PCB](images/1000011275.jpg)
-
-## Demo Video
-[![ESP32 PLC Demo Video](images/thumbnail.png)](https://youtu.be/9aVZepxMlHI)
 
 
